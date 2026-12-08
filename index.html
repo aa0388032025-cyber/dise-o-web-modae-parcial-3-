@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MODAÉ | Tu estilo, tu esencia</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff5f7;color:#333}
+header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:15px 30px;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.logo{font-size:28px;font-weight:900;letter-spacing:2px;color:#c9184a}
+.logo span{color:#ffb3c6}
+nav a{margin:0 10px;text-decoration:none;color:#333;font-weight:bold;font-size:14px}
+.btn{background:#c9184a;color:#fff;padding:10px 18px;border-radius:25px;text-decoration:none;font-weight:bold}
+.hero{background:linear-gradient(135deg,#ffccd5,#fff0f3);padding:60px 20px;text-align:center}
+.hero h1{font-size:42px;color:#4a0010;line-height:1.1}
+.hero h1 em{color:#c9184a;font-style:italic}
+.hero p{margin:20px auto;max-width:600px;font-size:17px}
+.hero .botones{margin-top:20px}
+.btn2{background:#333;color:#fff;padding:12px 20px;border-radius:25px;text-decoration:none;margin-left:10px;font-weight:bold}
+.seccion{padding:50px 20px;max-width:1100px;margin:auto;text-align:center}
+.seccion h2{font-size:32px;margin-bottom:10px}
+.seccion p.sub{color:#777;margin-bottom:30px}
+.cards{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.card{background:#fff;border-radius:15px;overflow:hidden;width:300px;box-shadow:0 5px 15px rgba(0,0,0,.1);text-align:left}
+.card img{width:100%;height:220px;object-fit:cover}
+.card div{padding:15px}
+.card h3{margin-bottom:5px}
+.precio{color:#c9184a;font-weight:900;font-size:18px}
+.nosotros{background:#fff0f3;display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:center;padding:50px 20px}
+.nosotros img{width:320px;border-radius:15px}
+.nosotros div{max-width:500px;text-align:left}
+.testi{background:#fff;padding:15px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,.08);width:300px}
+footer{background:#2b0010;color:#fff;padding:40px 20px;text-align:center;margin-top:30px}
+input,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+form{max-width:500px;margin:auto;background:#fff;padding:20px;border-radius:15px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">MODA<span>É</span></div>
+<nav><a href="#">Inicio</a><a href="#nosotros">Nosotros</a><a href="#colecciones">Colecciones</a><a href="#testimonios">Testimonios</a></nav>
+<a class="btn" href="#contacto">Contáctanos</a>
+</header>
+
+<section class="hero">
+<h1>MODAÉ<br><em>Tu estilo, tu esencia</em></h1>
+<p>Descubre prendas que hablan de ti. Elegancia, autenticidad y moda consciente para cada día.</p>
+<div class="botones">
+<a class="btn" href="#colecciones">Descubrir colección ↓</a>
+<a class="btn2" href="#colecciones">Explorar tendencias</a>
+</div>
+</section>
+
+<section class="seccion" id="nosotros">
+<h2>Sobre Nosotros</h2>
+<p class="sub">Más que moda, una forma de expresarte</p>
+<div class="nosotros">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800" alt="Moda">
+<div>
+<h3>Elegancia que se vive</h3><br>
+<p>En MODAÉ creemos que vestirse es una forma de contar tu historia. Diseñamos ropa cómoda, moderna y con estilo para que te sientas segura en cada momento.</p><br>
+<p>✔ Diseños exclusivos<br>✔ Telas de calidad<br>✔ Moda para todas</p><br>
+<a class="btn" href="#colecciones">Ver colección</a>
+</div>
+</div>
+</section>
+
+<section class="seccion" id="colecciones">
+<h2>Nuestras Colecciones</h2>
+<p class="sub">Encuentra tu look favorito</p>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800"><div><h3>Vestido Floral Primavera</h3><p>Vestido fresco y elegante para el día a día.</p><p class="precio">$35.00</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800"><div><h3>Conjunto Casual Chic</h3><p>Comodidad con estilo para cualquier ocasión.</p><p class="precio">$48.00</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800"><div><h3>Blusa Elegante Noche</h3><p>Perfecta para una cena especial.</p><p class="precio">$29.00</p></div></div>
+</div>
+</section>
+
+<section class="seccion" id="testimonios">
+<h2>Lo que dicen nuestras clientas</h2>
+<div class="cards">
+<div class="testi"><p>⭐⭐⭐⭐⭐</p><p>"Me encanta la calidad y el estilo. Me siento hermosa con cada prenda."</p><b>- María González</b></div>
+<div class="testi"><p>⭐⭐⭐⭐⭐</p><p>"La mejor tienda, atención increíble y ropa super bonita."</p><b>- Ana Pérez</b></div>
+<div class="testi"><p>⭐⭐⭐⭐⭐</p><p>"Mis outfits favoritos son todos de MODAÉ."</p><b>- Sofia Ramírez</b></div>
+</div>
+</section>
+
+<section class="seccion" id="contacto">
+<h2>Contáctanos</h2>
+<p class="sub">¿Quieres hacer un pedido? Escríbenos</p>
+<form>
+<input type="text" placeholder="Tu nombre" required>
+<input type="email" placeholder="Tu correo" required>
+<textarea placeholder="Tu mensaje"></textarea>
+<button class="btn" style="border:none;width:100%;cursor:pointer">Enviar mensaje</button>
+</form>
+</section>
+
+<footer>
+<h2>MODAÉ</h2>
+<p>Tu estilo, tu esencia</p><br>
+<p>© 2026 MODAÉ - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
